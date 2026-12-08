@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.10.29)  29 OCT 2025 15:08
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.10.29)  8 DEC 2026 10:07
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -838,15 +838,15 @@ Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
-* h-part:(L,W,R)=(74.68848pt, 448.1309pt, 74.68849pt)
-* v-part:(T,H,B)=(84.50467pt, 633.78513pt, 126.75705pt)
+* h-part:(L,W,R)=(59.74988pt, 478.00812pt, 59.74988pt)
+* v-part:(T,H,B)=(67.60269pt, 676.04005pt, 101.4041pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
-* \textwidth=448.1309pt
-* \textheight=633.78513pt
-* \oddsidemargin=2.41849pt
-* \evensidemargin=2.41849pt
-* \topmargin=-24.76532pt
+* \textwidth=478.00812pt
+* \textheight=676.04005pt
+* \oddsidemargin=-12.52011pt
+* \evensidemargin=-12.52011pt
+* \topmargin=-41.6673pt
 * \headheight=12.0pt
 * \headsep=25.0pt
 * \topskip=11.0pt
@@ -889,7 +889,7 @@ nput line 21.
 File: latest_pic.jpg Graphic file (type jpg)
 <use latest_pic.jpg>
 Package pdftex.def Info: latest_pic.jpg  used on input line 21.
-(pdftex.def)             Requested size: 71.62427pt x 53.70833pt.
+(pdftex.def)             Requested size: 76.85287pt x 57.63705pt.
 \makecvheaddetailswidth=\skip107
 \makecvheadpicturewidth=\skip108
 \makecvheadnamebox=\box74
@@ -899,7 +899,7 @@ LaTeX Font Warning: Font shape `T1/cmr/m/n' in size <34> not available
 (Font)              size <35.83> substituted on input line 21.
 
 
-Overfull \hbox (28.33629pt too wide) in paragraph at lines 21--21
+Overfull \hbox (4.43443pt too wide) in paragraph at lines 21--21
 [][]\T1/cmr/m/n/35.83 (-20) Alexandre[] []Bruneau[]  
  []
 
@@ -932,10 +932,10 @@ Package rerunfilecheck Info: File `cv.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  27056 strings out of 473190
- 517941 string characters out of 5715799
- 938737 words of memory out of 5000000
+ 517943 string characters out of 5715799
+ 941749 words of memory out of 5000000
  49794 multiletter control sequences out of 15000+600000
- 573867 words of font info for 99 fonts, out of 8000000 for 9000
+ 573924 words of font info for 99 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  129i,12n,129p,999b,458s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/fontawesome5/FontAweso
@@ -950,7 +950,7 @@ c/cm-super/sfrm3583.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/
 cm-super/sfsl1000.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm
 -super/sfsl1095.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-s
 uper/sfsl1728.pfb>
-Output written on cv.pdf (1 page, 763113 bytes).
+Output written on cv.pdf (1 page, 764812 bytes).
 PDF statistics:
  93 PDF objects out of 1000 (max. 8388607)
  66 compressed objects within 1 object stream
